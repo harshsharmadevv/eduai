@@ -1,0 +1,2 @@
+# eduai
+eduai_api
